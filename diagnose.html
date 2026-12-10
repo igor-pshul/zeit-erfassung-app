@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Lokale Zeiteintrag-Diagnose</title>
-    <script type="module" crossorigin src="/zeit-erfassung-app/assets/diagnose-bfgEBckE.js"></script>
+    <script type="module" crossorigin src="/zeit-erfassung-app/assets/diagnose-BmUukQaQ.js"></script>
     <link rel="modulepreload" crossorigin href="/zeit-erfassung-app/assets/modulepreload-polyfill-P2Xu9kJm.js">
   <link rel="manifest" href="/zeit-erfassung-app/manifest.webmanifest"></head>
   <body>
@@ -33,6 +33,11 @@
         </label>
         <button type="submit">IndexedDB auslesen</button>
       </form>
+      <div>
+        <button id="download-diagnostics" type="button" disabled>Diagnose als JSON exportieren</button>
+        <button id="copy-diagnostics" type="button" disabled>Diagnose JSON kopieren</button>
+      </div>
+      <pre id="diagnostic-summary" aria-live="polite"></pre>
       <pre id="diagnostic-output" aria-live="polite"></pre>
     </main>
   </body>
